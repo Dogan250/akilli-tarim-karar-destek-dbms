@@ -11,11 +11,13 @@ PostgreSQL, Flask ve Open-Meteo API kullanarak tarla nem/sulama durumunu ve trak
 - **PL/pgSQL İş Mantığı:** `tarla_nem_durumu_guncelle` ve `traktor_giris_iste` fonksiyonları ile otomatik durum analizi ve giriş loglama.
 - **Canlı Meteoroloji Entegrasyonu:** Open-Meteo API üzerinden çekilen yağış ve zemin nemi verileriyle risk skoru hesaplama.
 - **Flask Kontrol Paneli:** Tarla kartları, manuel nem girişi, vana kontrolü, sensör okumaları ve traktör log tabloları.
+## Görseller
+<img width="1845" height="970" alt="image" src="https://github.com/user-attachments/assets/31862e5b-4350-40df-8b45-15137714b2f9" />
+<img width="1845" height="972" alt="image" src="https://github.com/user-attachments/assets/2655e40f-0879-4c1a-b9ce-bd155cdc80ad" />
+<img width="1845" height="967" alt="image" src="https://github.com/user-attachments/assets/b5fb14a7-11e9-4d1a-8b0a-d41d12feb73f" />
 
-## Ekran Görüntüleri
 
-![Kontrol Paneli](assets/panel.png)
-![Veritabanı ve Tablolar](assets/pgadmin.png)
+
 
 ## Çalıştırma
 1. PostgreSQL'de `akilli_tarim` veritabanını oluşturun ve tablo/fonksiyon SQL betiklerini çalıştırın.
