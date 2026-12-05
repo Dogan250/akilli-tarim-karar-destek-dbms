@@ -73,8 +73,8 @@ CREATE TABLE otomasyon_kurallari (
 -- 2. İlk veri
 
 INSERT INTO sahipler(tc_kimlik,ad,soyad,telefon)VALUES-- ınsert ınto ile verilerimizi içeri otomatik veri alıyor kart yazacak yani biz değil
-('10096324768','Doğan','Doğanay','05517118066'),
-('17023022186','Ömer','Doğanay','05374683737');
+('38921738912','Doğan','Doğanay','472389472'),
+('47328947283','Ömer','Doğanay','423423523');
 
 INSERT INTO tarlalar(sahip_id,konum,ada,parsel,donum,arazi_durumu)VALUES
 (1,'Ankara Polatlı Yolu',145,12,250.50,'Sulu'),
