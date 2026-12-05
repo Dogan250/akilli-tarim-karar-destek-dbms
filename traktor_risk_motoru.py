@@ -5,7 +5,7 @@ import requests
 DB_CONFIG = {
     "dbname": os.getenv("PGDATABASE", "akilli_tarim"),
     "user": os.getenv("PGUSER", "postgres"),
-    "password": os.getenv("PGPASSWORD", "1234"),
+    "password": os.getenv("PGPASSWORD", "KENDİ ŞİFRENİZİ GİRİN BURAYA POST SQL DE BELİRLEDİĞİNİZ"),
     "host": os.getenv("PGHOST", "localhost"),
     "port": os.getenv("PGPORT", "5432"),
 }
